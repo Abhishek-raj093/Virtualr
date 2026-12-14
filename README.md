@@ -12,7 +12,7 @@
 </div>
 
 <p align="center">
-  <img src="src/assets/logo.png" alt="VirtualR logo" width="160" />
+  <img src="src/assets/logo.png" alt="VirtualR logo" width="120" />
 </p>
 
 ---
